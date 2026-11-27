@@ -19,9 +19,17 @@ Expected Output:
     Keyword: b=20
 """
 
+def debug_print(*args, **kwargs):
+    for arg in args:
+        print(f"Positional: {arg}")
+    for key, value in kwargs.items():
+        print(f"Keyword: {key}={value}")
+
+
 def main():
     # Write your code below:
-    pass
+    
+    debug_print(1, 2, 3, a=10, b=10)
 
 if __name__ == "__main__":
     main()

@@ -49,7 +49,7 @@ Symbols:
 |---------|--------|------|-------|
 | Ex21 — Functions Basics | ✅ | 11Nov2026 | |
 | Ex22 — Parameters & Defaults | ✅ | 11Nov2026 | |
-| Ex23 — Args & Kwargs | ⬜ | — | |
+| Ex23 — Args & Kwargs | ✅ | 27Nov2026 | |
 | Ex24 — Scope | ⬜ | — | |
 | Ex25 — Lambda | ⬜ | — | |
 | Ex26 — Modules | ⬜ | — | |
