@@ -16,9 +16,18 @@ Expected Output:
     Outside function: global=10
 """
 
+global_value = 10
+
+def local_func():
+    local_value = 5
+    print(f"Inside function: local={local_value}, global={global_value}")
+
 def main():
     # Write your code below:
-    pass
+
+    local_func()
+    print(f"Outside function: global={global_value}")
+
 
 if __name__ == "__main__":
     main()
