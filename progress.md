@@ -51,7 +51,7 @@ Symbols:
 | Ex22 — Parameters & Defaults | ✅ | 11Nov2026 | |
 | Ex23 — Args & Kwargs | ✅ | 27Nov2026 | |
 | Ex24 — Scope | ✅ | 28Nov2026 | |
-| Ex25 — Lambda | ⬜ | — | |
+| Ex25 — Lambda | ✅ | 28Nov2026 | |
 | Ex26 — Modules | ⬜ | — | |
 | Ex27 — Classes & Objects | ⬜ | — | |
 | Ex28 — Inheritance | ⬜ | — | |

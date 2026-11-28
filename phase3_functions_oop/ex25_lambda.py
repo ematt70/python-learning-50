@@ -14,7 +14,24 @@ Expected Output:
 
 def main():
     # Write your code below:
-    pass
+    
+    personDict = [
+        {
+        "name": "Alice",
+        "age": 30,
+        },
+        {
+        "name": "Charlie",
+        "age": 35
+        },
+        {   
+        "name": "Bob",
+        "age": 25
+        }
+    ]
+
+
+    print(sorted(personDict, key=lambda item: item['age']))
 
 if __name__ == "__main__":
     main()
