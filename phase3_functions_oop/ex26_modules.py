@@ -16,9 +16,11 @@ Expected Output:
     5
 """
 
+import helpers
+
 def main():
     # Write your code below:
-    pass
+    print(helpers.add(2, 3))
 
 if __name__ == "__main__":
     main()

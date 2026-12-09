@@ -13,3 +13,6 @@ Expected Behavior:
 """
 
 # Write your code below:
+
+def add(a, b):
+    return a + b

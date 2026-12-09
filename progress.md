@@ -52,7 +52,7 @@ Symbols:
 | Ex23 — Args & Kwargs | ✅ | 27Nov2026 | |
 | Ex24 — Scope | ✅ | 28Nov2026 | |
 | Ex25 — Lambda | ✅ | 28Nov2026 | |
-| Ex26 — Modules | ⬜ | — | |
+| Ex26 — Modules | ✅ | 08Dec2026 | |
 | Ex27 — Classes & Objects | ⬜ | — | |
 | Ex28 — Inheritance | ⬜ | — | |
 | Ex29 — Dunder Methods | ⬜ | — | |
