@@ -16,9 +16,20 @@ Expected Output:
     'Dune' by Frank Herbert (1965)
 """
 
+class Book:
+    def __init__(self, title, author, year):
+        self.title = title
+        self.author = author
+        self.year = year
+
+    def describe(self):
+        print(f'{self.title} by {self.author} ({self.year})')
+
+
 def main():
     # Write your code below:
-    pass
+    read = Book("Dune", "Frank Herbert", "1965")
+    read.describe()
 
 if __name__ == "__main__":
     main()
