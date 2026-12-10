@@ -55,7 +55,7 @@ Symbols:
 | Ex26 — Modules | ✅ | 08Dec2026 | |
 | Ex27 — Classes & Objects | ✅ | 08Dec2026 | |
 | Ex28 — Inheritance | ✅ | 09Dec2026 | |
-| Ex29 — Dunder Methods | ⬜ | — | |
+| Ex29 — Dunder Methods | ✅ | 09Dec2026 | |
 | Ex30 — Library System | ⬜ | — | |
 
 ---
