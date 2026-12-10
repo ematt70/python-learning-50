@@ -14,9 +14,29 @@ Expected Output:
     Meow!
 """
 
+class Animal:
+    
+    def speak(self):
+        print("Hello!")
+
+class Dog:
+
+    def speak(self):
+        print("Woof!")
+
+class Cat:
+
+    def speak(self):
+        print("Meow!")
+
 def main():
     # Write your code below:
-    pass
+#    animal = Animal()
+    dog = Dog()
+    cat = Cat()
+#    animal.speak()
+    dog.speak()
+    cat.speak()
 
 if __name__ == "__main__":
     main()

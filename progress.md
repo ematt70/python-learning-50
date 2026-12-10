@@ -54,7 +54,7 @@ Symbols:
 | Ex25 — Lambda | ✅ | 28Nov2026 | |
 | Ex26 — Modules | ✅ | 08Dec2026 | |
 | Ex27 — Classes & Objects | ✅ | 08Dec2026 | |
-| Ex28 — Inheritance | ⬜ | — | |
+| Ex28 — Inheritance | ✅ | 09Dec2026 | |
 | Ex29 — Dunder Methods | ⬜ | — | |
 | Ex30 — Library System | ⬜ | — | |
 
